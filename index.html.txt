@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juan Manuel Céspedes - Portafolio</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #ffffff;
+            color: #111111;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            max-width: 800px;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #111111;
+            padding-bottom: 10px;
+            margin: 60px 0 30px 0;
+            width: 100%;
+            max-width: 1000px;
+            text-align: left;
+        }
+
+        /* Galería */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        .gallery img, .profile-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f9f9f9;
+        }
+
+        .profile-container {
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        footer {
+            margin-top: 80px;
+            font-size: 0.8rem;
+            color: #999999;
+            letter-spacing: 1px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Juan Manuel Céspedes</h1>
+        <p>Portafolio de Fotografía - Registros y Nomenclaturas</p>
+    </header>
+
+    <h2>Proyecto Autoral</h2>
+    <div class="gallery">
+        <img src="autoral_01.jpg" alt="Autoral 1">
+        <img src="autoral_02.jpg" alt="Autoral 2">
+        <img src="autoral_03.jpg" alt="Autoral 3">
+        <img src="autoral_04.jpg" alt="Autoral 4">
+        <img src="autoral_05.jpg" alt="Autoral 5">
+        <img src="autoral_06.jpg" alt="Autoral 6">
+        <img src="autoral_07.jpg" alt="Autoral 7">
+        <img src="autoral_08.jpg" alt="Autoral 8">
+        <img src="autoral_09.jpg" alt="Autoral 9">
+        <img src="autoral_10.jpg" alt="Autoral 10">
+    </div>
+
+    <h2>Autorretrato</h2>
+    <div class="profile-container">
+        <img class="profile-img" src="perfil_01.jpg" alt="Autorretrato 1">
+    </div>
+
+    <h2>Primer Corte</h2>
+    <div class="gallery">
+        <img src="corte1_01.jpg" alt="Corte 1 - 1">
+        <img src="corte1_02.jpg" alt="Corte 1 - 2">
+        <img src="corte1_03.jpg" alt="Corte 1 - 3">
+        <img src="corte1_04.jpg" alt="Corte 1 - 4">
+        <img src="corte1_05.jpg" alt="Corte 1 - 5">
+    </div>
+
+    <h2>Segundo Corte</h2>
+    <div class="gallery">
+        <img src="corte2_01.jpg" alt="Corte 2 - 1">
+        <img src="corte2_02.jpg" alt="Corte 2 - 2">
+        <img src="corte2_03.jpg" alt="Corte 2 - 3">
+        <img src="corte2_04.jpg" alt="Corte 2 - 4">
+        <img src="corte2_05.jpg" alt="Corte 2 - 5">
+        <img src="corte2_06.jpg" alt="Corte 2 - 6">
+        <img src="corte2_07.jpg" alt="Corte 2 - 7">
+    </div>
+
+    <h2>Cierre</h2>
+    <div class="profile-container">
+        <img class="profile-img" src="perfil_02.jpg" alt="Autorretrato Final">
+    </div>
+
+    <footer>
+        <p>© 2026 — Juan Manuel Céspedes</p>
+    </footer>
+
+</body>
+</html>
